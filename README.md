@@ -21,7 +21,7 @@ Transmission/
 
 The scripts assume:
 
-- Hourly CSV files are stored under `Load_data/`
+- Hourly CSV files are stored under `Load_data/` *you should have load_data save in your own computer instead of on github*
 - Files follow the naming convention:
 
 ```
